@@ -12,7 +12,7 @@ Pour conserver vos associations et vos réglages, installez les mises à jour sa
 
 ### Test alpha
 
-La validation sur les Galaxy M12 et A55 est en cours de préparation. Les performances et la compatibilité dépendent du décodeur vidéo, de l’écran et du réseau. Les options avancées et le changement d’écran en session ne sont pas encore tous disponibles sur Android.
+La validation sur les Galaxy M12 et A55 est en cours de préparation. Les performances et la compatibilité dépendent du décodeur vidéo, de l’écran et du réseau. Les réglages vidéo avancés sont disponibles. Le sélecteur d’écran apparaît lorsque le PC propose plusieurs écrans. Le passage entre deux écrans physiques reste à vérifier.
 
 ## Accio PC for Android
 
@@ -20,4 +20,4 @@ This alpha channel distributes signed APKs only. Install the [Windows companion]
 
 Install updates over your existing app to keep your paired PCs and settings. If Android reports a signature conflict, keep the app installed and report the issue.
 
-Testing on Galaxy M12 and A55 hardware is pending. Some advanced settings and in-session display switching are not yet available.
+Testing on Galaxy M12 and A55 hardware is pending. Advanced video settings are available. The display picker appears when your PC offers more than one display. Switching between physical monitors still needs testing.
